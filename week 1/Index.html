@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <header>
+    <header class="header">
         <nav aria-label="Főmenü" class="navbar">
             <img src="STUDORO.svg" alt="Studoro" class="logo">
             <ul>
@@ -38,19 +38,27 @@
             <h2>Három lépés, és indul a tanulás</h2>
             <p>Se tankönyvhalom, se bonyolult beállítás. Csak nyisd meg az appot.</p>
             <img src="divider.svg" alt="">
-            <article class="feature-card1">
-                <h3>Válassz évfolyamot és tantárgyat</h3>
-                <p>5–12. osztály, minden fő tantárgy a NAT kerettanterv szerint.</p>
-            </article>
-            <article class="feature-card2">
-                <h3>Tanulj játékos leckékkel</h3>
-                <p>Rövid, interaktív leckék, valamint kvízek, játékok és azonnali magyarázat, ha elakadsz.</p>
-            </article>
-            <article class="feature-card3">
-                <h3>Gyűjtsd a pontokat, kövesd a fejlődést</h3>
-                <p>Az XP, a szintek és a sorozatok fenntartják a lendületet. A statisztikák pedig megmutatják az
-                    eredményt.</p>
-            </article>
+            <ul class="feature-list">
+                <li>
+                    <article class="feature-card1">
+                        <h3>Válassz évfolyamot és tantárgyat</h3>
+                        <p>5–12. osztály, minden fő tantárgy a NAT kerettanterv szerint.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="feature-card2">
+                        <h3>Tanulj játékos leckékkel</h3>
+                        <p>Rövid, interaktív leckék, valamint kvízek, játékok és azonnali magyarázat, ha elakadsz.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="feature-card3">
+                        <h3>Gyűjtsd a pontokat, kövesd a fejlődést</h3>
+                        <p>Az XP, a szintek és a sorozatok fenntartják a lendületet. A statisztikák pedig megmutatják az
+                            eredményt.</p>
+                    </article>
+                </li>
+            </ul>
         </section>
         <section class="kapcsolat" id="kapcsolat">
             <h2>Kapcsolatfelvétel</h2>
@@ -60,8 +68,8 @@
                 <label for="name">Név</label>
                 <input id="name" type="text" placeholder="Lajos Mizse" autocomplete="name" required name="name">
                 <button type="submit" class="button-primary">Beküldés</button>
-            <!-- A submit csak azt küldi el, ami a form-on belül van! A "name" a szervernek szól, ezért azt oda kell írni!-->
-            <fieldset>
+                <!-- A submit csak azt küldi el, ami a form-on belül van! A "name" a szervernek szól, ezért azt oda kell írni!-->
+                <fieldset>
                     <legend>Melyik évfolyamra jársz?</legend>
                     <input id="ev1" type="radio" name="evfolyam" value="9">
                     <label for="ev1">9.évfolyam</label>
@@ -70,7 +78,7 @@
                     <label for="ev2">10.évfolyam</label>
                     <input id="ev3" type="radio" name="evfolyam" value="11">
                     <label for="ev3">11.evfolyam</label>
-            </fieldset>
+                </fieldset>
             </form>
         </section>
     </main>
