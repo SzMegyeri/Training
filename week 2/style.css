@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+}
+
+/* legelején, megmondja, hogy a border és padding is beleértendő a szélességbe */
+:root {
+    --primary-color: #FF6B6B;
+    --secondary-color: #4ECDC4;
+    --background-color: #F7FFF7;
+    --text-color: #1A1A1A;
+    --ratio: 1.5;
+    --step-0: 1rem;
+    /* ha rem-hez nézi, ami 16px, akkor a böngésző betűméret állításával igazodik */
+    --step-1: calc(var(--step-0) * var(--ratio));
+    --font-family: 'Arial', sans-serif;
+}
+
+/* olyan, mint a tokenek Figma-ban, hogy ne hard coded legyen, hanem változóként, mindent meeg lehet itt adni */
+.header {
+    display: flex;
+    /* A display:flex a Figma autolayoutjának felel meg, ezen belül
+    tudom állítani, hogy hug contents vagy fill container */
+    flex-direction: row;
+    justify-content: space-between;
+     /* A főtengely arra mutat, amerre az elemek vannak, kereszttengely erre merőleges */
+    align-items: center;
+     /* ez a kereszttengely, mindig merőleges a főtengelyre, a főtengelyt pedig a flex-direction határozza meg */
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    list-style: none;
+}
+
+.feature-list {
+    display: grid; /* a grid a közvetlen gyerekeket rendezi, ezért kell egy szülő neki, ez az "ul" lett */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2%;
+}
+
+/* .features {
+display: grid;
+grid-template-columns: repeat(3, 1fr);  "az fr = fraction, tehát 3 egyenlő részre osztja a gridet, delehet 1fr, 2fr, 1fr és akkor a középső 2x akkora lesz, mint a szélsők"
+gap: 2%; }
+hug contents - alap // align-self: stretch
+fill container - flex:1 // align-self: stretch
+fixed - width:200px, flex:none // height:200px */
