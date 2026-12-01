@@ -126,7 +126,7 @@ discount(120, 25); /* meghívom a függvényt 120-al és 25-tel */
 const discount2 = (price, discount) => price * (100 - discount) / 100; /* rövid alak, arrow function, egy sorban - nem kell zárójel és return se */
 
 
-/////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////// bohóckodások (gyakorlások)
 let pricetier1 = {
     monthly: 10,
     yearly: 100,
