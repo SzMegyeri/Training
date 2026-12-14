@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studoro – Leckéim</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <h1>Leckéim</h1>
+        <p class="progress" id="progress"></p>
+      </header>
+
+      <!-- Bezárható értesítés: a JS tölti ki (vagy hagyja üresen) -->
+      <div id="alert-slot"></div>
+
+      <!-- Szűrőgombok: a JS rajzolja ki -->
+      <div class="filters" id="filters" role="group" aria-label="Leckék szűrése"></div>
+
+      <!-- Leckelista vagy üres állapot: a JS rajzolja ki -->
+      <section id="list-slot" aria-label="Leckék"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
